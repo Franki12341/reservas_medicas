@@ -15,7 +15,11 @@ void main() async {
 }
 
 class DefaultFirebaseOptions {
-  static FirebaseOptions? get currentPlatform => null;
+  static 
+  
+  
+  
+   get currentPlatform => null;
 }
 
 class MedicalReservationApp extends StatelessWidget {

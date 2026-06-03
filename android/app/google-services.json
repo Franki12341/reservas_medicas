@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "873621160663",
+    "project_id": "device-streaming-da9f7eaa",
+    "storage_bucket": "device-streaming-da9f7eaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873621160663:android:d222c03843389adcfce692",
+        "android_client_info": {
+          "package_name": "com.example.examen01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzoNol5HIxAx6vp6CUq3y4IhlOsFRwU3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873621160663:android:8dbbe51ead881a29fce692",
+        "android_client_info": {
+          "package_name": "com.example.semana06"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzoNol5HIxAx6vp6CUq3y4IhlOsFRwU3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873621160663:android:23cb2eb8bd18d526fce692",
+        "android_client_info": {
+          "package_name": "com.example.tesis_reservas_medicas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzoNol5HIxAx6vp6CUq3y4IhlOsFRwU3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
